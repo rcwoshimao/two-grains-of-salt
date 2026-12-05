@@ -25,3 +25,7 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
+
+# Local Claude Code settings and one-off task notes
+.claude/
+instruction.md

@@ -209,7 +209,6 @@ function Questions() {
       <div className="answers"> 
         {answers.map((item, idx) => (
           <Answerbox
-            // eslint-disable-next-line react/no-array-index-key
             key={idx}
             questionSubmitted={item?.questionSubmitted}
             answer={item?.answer}

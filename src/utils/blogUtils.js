@@ -1,6 +1,9 @@
 import { marked } from 'marked';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
+// Posts, post images and git history, with hidden posts removed in production builds.
+// See scripts/published-posts-plugin.js.
+import { postModules, postImages, gitHistory as publishedGitHistory } from 'virtual:published-posts';
 
 // Configure marked with KaTeX and image handling
 const renderer = {
@@ -42,7 +45,8 @@ const renderer = {
       const pathParts = window.location.pathname.split('/').filter(Boolean);
       const currentSlug = pathParts[pathParts.length - 1];
       if (currentSlug) {
-        const postSpecificImg = new URL(`../posts/${currentSlug}/${href}`, import.meta.url).href;
+        const postSpecificImg = postImages[`/src/posts/${currentSlug}/${href}`];
+        if (!postSpecificImg) throw new Error('Image not found');
         return `<img src="${postSpecificImg}" alt="${text}" title="${title || ''}" class="blog-image" />`;
       }
 
@@ -59,15 +63,10 @@ const renderer = {
 marked.use({ renderer });
 
 // Import all blog posts
-const blogPosts = import.meta.glob('../posts/**/*.js', { eager: true });
+const blogPosts = postModules;
 
 // Import git history
-let gitHistory = {};
-try {
-  gitHistory = (await import('../data/git-history.json', { assert: { type: 'json' } })).default || {};
-} catch (error) {
-  console.warn('Could not load git-history.json, using current date for all posts');
-}
+const gitHistory = publishedGitHistory || {};
 
 
 function getCreatedAtFromFilename(fileName) {

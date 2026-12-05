@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import publishedPosts from './scripts/published-posts-plugin.js'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [publishedPosts(), react()],
   build: {
     target: 'esnext',
     outDir: 'dist',
