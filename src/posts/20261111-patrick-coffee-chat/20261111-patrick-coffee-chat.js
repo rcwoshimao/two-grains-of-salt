@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "On Leading Through Complexity: A Coffee Chat with Principle TPM Patrick S",
+  title: "On Leading Through Complexity: A Chat with Patrick S, Principle TPM at Mastercard",
   tags: ["CoffeeChat/CoffeeChat"], 
   summary: "A coffee chat with Patrick S, a Principal Technical Program Manager, about cross-team leadership, career growth, corporate security, and advice for people early in their careers.",
   hidden: false // This post will show up in the blog list
