@@ -41,7 +41,7 @@
   },
   "20260428-operating-principle.js": {
     "createdAt": "2026-04-28T12:00:00.000Z",
-    "updatedAt": "2026-07-24T22:45:19+08:00"
+    "updatedAt": "2026-12-08T13:37:17-08:00"
   },
   "20260721-facing-the-inevitable.js": {
     "createdAt": "2026-07-21T12:00:00.000Z",
@@ -49,11 +49,15 @@
   },
   "20260724-gone-a-long-way.js": {
     "createdAt": "2026-07-24T12:00:00.000Z",
-    "updatedAt": "2026-07-24T22:45:19+08:00"
+    "updatedAt": "2026-12-03T12:59:52-08:00"
   },
   "20260831-cristina-coffee-chat.js": {
     "createdAt": "2026-08-31T12:00:00.000Z",
-    "updatedAt": "2026-08-31T15:07:57-05:00"
+    "updatedAt": "2026-12-08T13:37:17-08:00"
+  },
+  "20261111-patrick-coffee-chat.js": {
+    "createdAt": "2026-11-11T12:00:00.000Z",
+    "updatedAt": "2026-12-08T13:37:17-08:00"
   },
   "spoon-theory.js": {
     "createdAt": "2025-08-20T16:16:58-05:00",
